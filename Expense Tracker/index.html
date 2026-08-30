@@ -39,11 +39,25 @@
             --danger: #EF4444;
             --success: #10B981;
         }
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
-        body { background-color: var(--bg); color: var(--text); padding: 20px; }
+        *{ 
+            box-sizing: border-box; 
+            margin: 0; padding: 0; 
+            font-family: 'Segoe UI', system-ui, sans-serif; 
+        }
+        body{ 
+            background-color: var(--bg); 
+            color: var(--text); 
+            padding: 20px; 
+        }
         
-        .container { max-width: 600px; margin: 0 auto; }
-        .header { text-align: center; margin-bottom: 20px; }
+        .container{
+            max-width: 600px; 
+            margin: 0 auto;
+        }
+        .header{
+            text-align: center; 
+            margin-bottom: 20px;
+        }
         
         .summary-card {
             background-color: var(--primary);
@@ -54,8 +68,15 @@
             margin-bottom: 24px;
             text-align: center;
         }
-        .summary-card h2 { font-size: 1rem; font-weight: 400; opacity: 0.9; }
-        .summary-card h1 { font-size: 2.5rem; margin-top: 8px; }
+        .summary-card h2{
+            font-size: 1rem; 
+            font-weight: 400; 
+            opacity: 0.9;
+        }
+        .summary-card h1{ 
+            font-size: 2.5rem; 
+            margin-top: 8px; 
+        }
 
         .transaction-list {
             background: var(--surface);
@@ -63,7 +84,10 @@
             padding: 16px;
             box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
-        .transaction-list h3 { margin-bottom: 16px; font-size: 1.2rem; }
+        .transaction-list h3{ 
+            margin-bottom: 16px; 
+            font-size: 1.2rem; 
+        }
 
         .tx-item {
             display: flex;
@@ -74,17 +98,44 @@
         }
         .tx-item:last-child { border-bottom: none; }
         
-        .tx-details strong { display: block; font-size: 1rem; }
-        .tx-details span { font-size: 0.85rem; color: #6B7280; }
+        .tx-details strong{ 
+            display: block; 
+            font-size: 1rem; 
+        }
+        .tx-details span{ 
+            font-size: 0.85rem; 
+            color: #6B7280;
+        }
         
         .tx-amount { font-weight: bold; font-size: 1.1rem; }
         .debit { color: var(--danger); }
         .credit { color: var(--success); }
 
         /* Mock SMS Input for testing */
-        .test-panel { margin-top: 30px; padding: 16px; background: #e0e7ff; border-radius: 8px; }
-        textarea { width: 100%; padding: 8px; margin-top: 8px; border-radius: 4px; border: 1px solid #ccc; }
-        button { background: var(--primary); color: white; border: none; padding: 10px 16px; border-radius: 6px; cursor: pointer; margin-top: 8px; width: 100%; font-weight: bold;}
+        .test-panel{ 
+            margin-top: 30px; 
+            padding: 16px; 
+            background: #e0e7ff; 
+            border-radius: 8px; 
+        }
+        textarea { 
+            width: 100%; 
+            padding: 8px; 
+            margin-top: 8px; 
+            border-radius: 4px; 
+            border: 1px solid #ccc; 
+        }
+        button { 
+            background: var(--primary); 
+            color: white; 
+            border: none; 
+            padding: 10px 16px; 
+            border-radius: 6px; 
+            cursor: pointer; 
+            margin-top: 8px; 
+            width: 100%; 
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
